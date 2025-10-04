@@ -1,0 +1,15 @@
+[project]
+name = "mcp-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google>=3.0.0",
+    "google-generativeai>=0.8.5",
+    "mcp[cli]>=1.15.0",
+    "pillow>=11.3.0",
+    "pyautogui>=0.9.54",
+    "pyobjc>=11.1",
+    "uno>=0.3.3",
+]
